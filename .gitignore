@@ -1,0 +1,32 @@
+# Dependencies: npm install brings these back
+node_modules/
+
+# Build output
+.next/
+out/
+build/
+
+# Files Next.js and TypeScript generate
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+
+# Vercel's local settings
+.vercel/
+
+# Logs
+*.log
+
+# Test coverage
+coverage/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
