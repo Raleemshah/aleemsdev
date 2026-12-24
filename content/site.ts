@@ -9,9 +9,9 @@ export const site = {
   invite: "Each letter is 64 real bits. Press or drag to flip a few, and watch the memory repair itself.",
   description:
     "Aleem Shah is a systems programmer. Kernels, allocators, schedulers and memory, shown as things you can press, break and listen to.",
-  email: "hello@example.com",
+  email: "aleemshahp@gmail.com",
   links: [
-    { label: "GitHub", href: "https://github.com/" },
+    { label: "GitHub", href: "https://github.com/Raleemshah" },
     { label: "LinkedIn", href: "https://www.linkedin.com/" },
   ],
 };
